@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 56" width="1280" height="56" role="img" aria-label="Open source">
+  <path d="M4.0 15 l2 28 M12.4 15 l-2 28 M20.8 15 l2 28 " fill="none" stroke="#a67c4e" stroke-width="3" stroke-linecap="round"/>
+  <text x="47" y="37" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" letter-spacing="5" fill="#8a826f">OPEN SOURCE</text>
+  <rect x="284" y="28" width="996" height="1.5" fill="#8a826f" opacity="0.45"/>
+</svg>
